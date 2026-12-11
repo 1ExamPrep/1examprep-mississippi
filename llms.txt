@@ -65,3 +65,7 @@
 ## Facts
 - Commercial license: jobs over $50,000. Residential: new homes over $50,000, remodeling or roofing over $10,000. Fire sprinklers: $5,000 public, $10,000 private.
 - Mississippi has no statewide journeyman or master electrician or plumber license; cities and counties issue those.
+
+## About and free tools
+- [About Pass Your Mississippi Contractor Exam](https://passyourmississippicontractorexam.com/about/): run by 1 Exam Prep
+- [Free practice test](https://passyourmississippicontractorexam.com/free-practice-test/)
